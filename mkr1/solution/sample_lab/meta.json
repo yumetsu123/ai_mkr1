@@ -1,0 +1,13 @@
+{
+  "template": "nodejs",
+  "discipline": "Веб-розробка на Node.js",
+  "labNumber": 3,
+  "topic": "REST API з Express.js та інтеграційне тестування",
+  "variant": 5,
+  "student": "Грицай Іван Вікторович",
+  "studentShort": "Грицай І.В.",
+  "group": "ІПЗ-23-5",
+  "stampGroup": "ФІКТ Гр. ІПЗ-23-5[1]",
+  "teacher": "Петросян А.Р.",
+  "teacherShort": "Петросян А.Р."
+}

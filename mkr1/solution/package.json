@@ -1,0 +1,15 @@
+{
+  "name": "lab-report-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-генератор звітів з лабораторних робіт за стандартом ДУ «Житомирська політехніка»",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js --input ./sample_lab --output ../evidence/outputs/sample_report.docx",
+    "dry": "node src/index.js --input ./sample_lab --dry-run"
+  },
+  "dependencies": {
+    "docx": "^9.2.0",
+    "dotenv": "^16.4.7"
+  }
+}

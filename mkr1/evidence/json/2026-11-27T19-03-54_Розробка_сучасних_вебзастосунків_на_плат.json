@@ -1,0 +1,66 @@
+{
+  "goal": "метою лабораторної роботи є набуття практичних навичок unit‑тестування асинхронного коду на Node.js, зокрема:",
+  "goalBullets": [
+    "розробити та типізувати асинхронні утиліти за допомогою generics;",
+    "написати та запустити Jest‑тести, що перевіряють коректність їх роботи."
+  ],
+  "steps": [
+    {
+      "title": "Типізація функцій через generics",
+      "description": "Використано generic‑параметри T, R у функції processInBatches, що дозволяє обробляти дані різних типів.",
+      "files": [
+        "src/async-utils.ts"
+      ],
+      "screenshots": []
+    },
+    {
+      "title": "Налаштування проєкту для тестування",
+      "description": "Додано jest.config.js, налаштовано ts‑jest та скрипти у package.json.",
+      "files": [
+        "jest.config.js",
+        "package.json"
+      ],
+      "screenshots": []
+    },
+    {
+      "title": "Тести для fetchUserProfiles",
+      "description": "Перевірено повернення профілів, порядок і обробку порожнього масиву.",
+      "files": [
+        "__tests__/async-utils.test.ts"
+      ],
+      "screenshots": []
+    },
+    {
+      "title": "Тести для retryOperation",
+      "description": "Тести охоплюють успішний перший виклик, повтори до успіху, вичерпання спроб та використання значення за замовчуванням.",
+      "files": [
+        "__tests__/async-utils.test.ts"
+      ],
+      "screenshots": []
+    },
+    {
+      "title": "Тести для processInBatches",
+      "description": "Перевірено об’єднання результатів, обробку останньої неповної пачки, використання generics та випадок порожнього вводу.",
+      "files": [
+        "__tests__/async-utils.test.ts"
+      ],
+      "screenshots": []
+    },
+    {
+      "title": "Тести для raceWithTimeout",
+      "description": "Тести підтверджують успішне завершення до таймауту та відхилення з повідомленням про перевищення часу.",
+      "files": [
+        "__tests__/async-utils.test.ts"
+      ],
+      "screenshots": []
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/results.png",
+      "caption": "Результати виконання всіх Jest‑тестів, включаючи успішні та провалені випадки."
+    }
+  ],
+  "qa": [],
+  "conclusions": "У ході роботи успішно реалізовано асинхронні утиліти з типізацією generics, налаштовано середовище Jest для TypeScript та написано повний набір юніт‑тестів, що охоплює різні сценарії використання. Тести підтвердили коректність функцій fetchUserProfiles, retryOperation, processInBatches і raceWithTimeout, а також продемонстрували ефективність обробки таймаутів і повторних спроб. Отримані результати підтверджують готовність коду до подальшої інтеграції у проєкт."
+}
